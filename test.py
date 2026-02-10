@@ -6,4 +6,6 @@ class employee:
         print(f"Employee name is {self.name}")
 
 e1 = employee("Johhn")
-e1.info()        
+e2 = employee("Smith")
+e1.info()
+e2.info()        
